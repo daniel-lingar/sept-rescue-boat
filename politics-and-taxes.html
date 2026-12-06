@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Much of Addiction Labels Are Based on Politics and Taxes? — The Rescue Boat</title>
+<meta name="description" content="How much of what we call addiction is really a matter of politics and taxes? A chapter from The Rescue Boat by Daniel Bret Lingar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #060607;
+    --panel: #0c0c0f;
+    --white: #f4f2ec;
+    --muted: #a9a79e;
+    --gold: #d4af37;
+    --gold-light: #f6e27a;
+    --gold-pale: #fbf5b7;
+    --gold-deep: #8a6d1f;
+    --purple: #8b7cf6;
+    --purple-dim: rgba(139, 124, 246, 0.35);
+    --line: rgba(212, 175, 55, 0.28);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 60% 32% at 50% -6%, rgba(139, 124, 246, 0.14), transparent 70%),
+      radial-gradient(ellipse 50% 28% at 50% 108%, rgba(212, 175, 55, 0.10), transparent 70%);
+    z-index: 0;
+  }
+  .wrap { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  .back { padding-top: 40px; }
+  .back a { color: var(--gold); text-decoration: none; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; }
+  .back a:hover { color: var(--gold-light); }
+  header.hero { text-align: center; padding: 56px 0 40px; }
+  .eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 9px 22px 9px 26px;
+    margin-bottom: 36px;
+    background: rgba(212, 175, 55, 0.05);
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.08;
+    background: linear-gradient(180deg, var(--gold-pale) 0%, var(--gold-light) 22%, var(--gold) 48%, var(--gold-deep) 62%, var(--gold-light) 80%, #f9eec7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .byline { margin-top: 22px; font-size: 12px; letter-spacing: 0.34em; text-transform: uppercase; color: var(--muted); }
+  .byline b { color: var(--white); font-weight: 500; letter-spacing: 0.34em; }
+  .divider { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 36px auto 0; max-width: 420px; }
+  .divider::before, .divider::after { content: ""; height: 1px; flex: 1; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .divider::after { background: linear-gradient(90deg, var(--gold), transparent); }
+  .divider .gem { width: 8px; height: 8px; background: var(--purple); transform: rotate(45deg); box-shadow: 0 0 14px var(--purple-dim); }
+  article.chapter { max-width: 760px; margin: 0 auto; padding: 24px 0 72px; border-top: 1px solid rgba(255,255,255,0.06); }
+  article.chapter h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(26px, 3.6vw, 34px);
+    line-height: 1.2;
+    margin: 1.7em 0 0.6em;
+    background: linear-gradient(180deg, #fdf9dc, var(--gold-light) 40%, var(--gold) 75%, var(--gold-deep));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  article.chapter h2:first-child { margin-top: 0.4em; }
+  article.chapter p { font-family: Georgia, 'Times New Roman', serif; font-size: 17.5px; line-height: 1.8; color: #d8d5cb; margin-bottom: 1.1em; }
+  article.chapter p em { color: #efece2; }
+  article.chapter hr { border: none; border-top: 1px solid var(--line); margin: 2.2em 0; }
+  .cta { text-align: center; padding: 0 0 72px; }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding: 18px 38px;
+    border-radius: 2px;
+    color: #1a1405;
+    background: linear-gradient(135deg, #fbf5b7 0%, var(--gold-light) 28%, var(--gold) 52%, var(--gold-deep) 74%, var(--gold-light) 100%);
+    box-shadow: 0 10px 34px rgba(212, 175, 55, 0.28), inset 0 1px 0 rgba(255,255,255,0.75), inset 0 -1px 0 rgba(0,0,0,0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 16px 44px rgba(212, 175, 55, 0.4), inset 0 1px 0 rgba(255,255,255,0.8), inset 0 -1px 0 rgba(0,0,0,0.25); }
+  footer.site { border-top: 1px solid rgba(255,255,255,0.06); padding: 56px 0 64px; text-align: center; }
+  footer.site .crisis { font-size: 14px; color: var(--muted); }
+  footer.site .crisis b { color: var(--white); font-weight: 500; }
+  footer.site .legal { margin-top: 22px; font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #6f6d66; line-height: 2; }
+  footer.site .legal .gold { color: var(--gold); }
+  @media (max-width: 640px) {
+    article.chapter p { font-size: 16.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="back"><a href="index.html">&larr; The Rescue Boat</a></div>
+  <header class="hero">
+    <div class="eyebrow">New Chapter &middot; The Rescue Boat</div>
+    <h1>How Much of Addiction Labels Are Based on Politics and Taxes?</h1>
+    <div class="byline">by <b>Daniel Bret Lingar</b></div>
+    <div class="divider"><span class="gem"></span></div>
+  </header>
+  <article class="chapter">
+<h2>The question</h2>
+<p>How much of what we call "addiction" is really a matter of politics and taxes?</p>
+<p>The question sounds almost conspiratorial. The honest answer is: more than most people realize, but not in the simple sense that addiction is fake, or that every diagnosis is a political invention.</p>
+<p>The key distinction is between three different things that often get blurred together.</p>
+<p>The clinical condition: compulsive use, loss of control, tolerance, withdrawal, continued use despite harm.</p>
+<p>The legal status: whether the substance is scheduled, taxed, regulated, prohibited, or criminalized.</p>
+<p>The social label: who gets called a "patient," a "consumer," a "customer," an "addict," a "junkie," or a "felon."</p>
+<p>These are not the same machine. The biology of dependence runs on receptors, dose, tolerance, and baseline vulnerability. The social label runs on statutes, tax codes, enforcement budgets, insurance status, racial hierarchy, and institutional incentives. Politics does its work in the gap between the two.</p>
+<p>So how much of the label is politics and taxes? A great deal of the label, less of the biology, and almost all of the punishment. The receptors do not read tax stamps. The institutions around the user do.</p>
+<p>This chapter is not here to say addiction is okay. It is not here to make the effects smaller, or to pretend the damage does not count. It is here because shame is the glue, and shame grows on the lie that the label is the truth about you. Show where the label came from, and the shame loosens its grip, without excusing a single thing.</p>
+<hr />
+<h2>Before the law: a marketplace without a moral panic</h2>
+<p>In the late nineteenth century, opium, morphine, and cocaine were not hidden in the shadows. They were sold openly in pharmacies, mail-order catalogs, and patent medicines. Bayer marketed heroin as a cough remedy. Cocaine appeared in tonics and, for a time, in soft drinks. Many people became dependent, and many of them were middle-class women medicated by their own doctors. Dependence was often treated as a misfortune, a medical problem, or a private vice, not necessarily a criminal identity.</p>
+<p>After the Civil War, thousands of veterans came home dependent on morphine. It was called "soldier's disease," and the country treated it as the cost of service, not a crime. The same drug, in a different body, with a different story attached, got a different name and a different response.</p>
+<p>The label shifted as the customer base shifted. Fear of the drug became tangled with fear of the people associated with it: Chinese immigrants and opium dens, Black men and cocaine, later Mexican immigrants and marijuana. Reformers, newspapers, and politicians gave the public a face to blame. The "addict" stopped being a patient and became a type of person, a figure onto whom anxieties about race, class, migration, and disorder could be projected.</p>
+<p>This is one of the central mechanisms in the history of addiction labeling: the pharmacology did not change nearly as fast as the politics of who was using the drug.</p>
+<p>The soldier got sympathy. The immigrant got a raid. The drug was the same. The label followed the user, not the chemistry.</p>
+<hr />
+<h2>The tax code was the original drug law</h2>
+<p>Federal drug prohibition did not begin as a pure public-health crusade. It began partly as a tax scheme, and partly because of a constitutional problem. In the early twentieth century, lawmakers doubted that the federal government could directly ban the sale or use of medicines inside individual states. Alcohol Prohibition required a constitutional amendment for exactly that reason. For narcotics, Congress took a shortcut through its power to tax.</p>
+<p>The Harrison Narcotics Tax Act of 1914 was written as a revenue measure. Anyone who produced, imported, or distributed opium or coca products had to register with the Bureau of Internal Revenue and pay a special tax. The registration and order-form system gave the government a paper trail and a lever. Anyone outside that system was a tax violator.</p>
+<p>Then the courts and prosecutors narrowed the door. In Webb v. United States (1919), the Supreme Court held that a doctor could not prescribe maintenance doses to a person simply because they were dependent. Prosecutions of physicians followed, and the municipal clinics that had been dispensing to dependent patients were shut down by the early 1920s.</p>
+<p>People who were physically dependent did not stop being dependent. They moved from a doctor's office to the black market, and the law followed them there.</p>
+<p>That is the part that should sit with you. The government did not eliminate dependence. It eliminated the legal, medical, measured way of managing it, and then punished the people who found the only way left. The clinic door closed. The street door opened. And the same person, with the same body and the same need, went from a patient to a criminal without changing anything about himself except where he got his supply.</p>
+<p>Two decades later, the same blueprint was applied to cannabis. The Marihuana Tax Act of 1937 imposed a transfer tax and required stamps, with steep penalties for anyone dealing without one. The structural trap was this: to obtain a stamp, you had to present the cannabis to the government, which meant admitting to possession of an item that was already illegal under state law in most places. In Leary v. United States (1969), the Supreme Court struck the law down because it forced self-incrimination.</p>
+<p>A public-health crusade, in other words, had been built on a legal mechanism that the Court eventually called unconstitutional.</p>
+<p>The lesson is not that taxes are always illegitimate. The lesson is that the tax code has functioned as a back door to prohibition, and once the tax machinery was in place, the label "addict" became easier to attach to anyone who fell outside the licensed, registered, taxed supply chain.</p>
+<hr />
+<h2>The sin tax double standard</h2>
+<p>While untaxed substances were turned into felonies, substances that could be bottled, branded, and taxed were protected, regardless of how addictive or deadly they were.</p>
+<p>The history here is revealing. Before the federal income tax existed, the Sixteenth Amendment came in 1913, alcohol excise taxes made up a huge share of federal revenue, on the order of a third in some years. Part of what made Alcohol Prohibition politically possible was the income tax, which freed the government from depending on liquor money. And part of what ended it in 1933 was the Depression, when the government needed revenue badly. Alcohol went from outlawed to taxable in the same breath.</p>
+<p>Alcohol and tobacco remain among the deadliest and most physically addictive substances in common use. Yet a pack-a-day smoker or an executive with four bourbons every night is rarely called an "addict" in the tone reserved for street users. They are "consumers." Federal and state governments collect tens of billions of dollars a year in excise taxes on alcohol and tobacco, and an entire industry employs lobbyists to protect the framing.</p>
+<p>Cannabis shows the mechanism in real time. As states legalized it in the twenty-first century, the language shifted almost overnight. The plant that had put people in prison for decades became "wellness," "adult-use retail," and "agricultural commerce" once states worked out how to attach a 15 to 30 percent excise tax to every sale.</p>
+<p>The pattern is not subtle: when the state gets its cut, the user is a customer. When the state is cut out, the user is an addict.</p>
+<p>That does not mean legalization is hypocritical in every respect. Regulated supply has real safety advantages. A pharmacy bottle has a known dose and a known purity. A street bag does not, and that difference can be the difference between living and dying. But it does mean that the moral vocabulary around drugs is not purely pharmacological. It tracks revenue.</p>
+<p>Ask the question the other way around and it gets clearer. If the state announced tomorrow that it would tax and regulate heroin the way it taxes alcohol, the pharmacology would not change by a single receptor. The label would. The same person, the same body, the same need, would go from felon to customer in the time it takes to pass a bill.</p>
+<hr />
+<h2>Bureaucratic survival and racial panic</h2>
+<p>Enforcement agencies need missions, and missions need threats. Harry Anslinger became head of the Federal Bureau of Narcotics in 1930, three years before Alcohol Prohibition ended. Historians argue about how much his campaigning was personal conviction and how much was institutional survival, but both ran in the same direction. His public messaging linked cannabis and narcotics to Mexican immigrants and Black Americans, with sensational warnings about crime, madness, and threats to white women.</p>
+<p>An agency that had been built to chase liquor was about to lose its reason to exist. It found a new one. The threat did not need to be new. It only needed a new face.</p>
+<p>The pattern repeated. The Controlled Substances Act of 1970 created the scheduling system that still governs federal drug law, and Nixon declared drug abuse "public enemy number one" in 1971. Decades later, journalist Dan Baum published a 1994 interview in which Nixon's domestic policy chief, John Ehrlichman, reportedly said the administration saw the anti-war left and Black Americans as political enemies, and that tying them to marijuana and heroin let the government raid their homes, break up meetings, and vilify them on the evening news. Ehrlichman's family disputed that account after it was published, and it is one person's recollection, so treat it as a claim worth weighing, not settled proof.</p>
+<p>What is not in dispute is the outcome: drug enforcement was applied unevenly by race, and the penalties reflected it. The 1986 federal law set a 100-to-1 sentencing ratio between crack and powder cocaine, a disparity Congress only reduced to roughly 18-to-1 in 2010.</p>
+<p>The label "addict," and later "felon," became a way to strip credibility, employment, housing, and in many states voting rights, without a lawmaker ever writing a statute naming the real targets. The drug war did not need to say "we are targeting a racial group." It only needed to attach stigma and criminal liability to the substances and markets associated with that group.</p>
+<hr />
+<h2>Gatekeeping: who counts as sick, and who counts as criminal</h2>
+<p>Today, that divide still decides how similar biological states are judged.</p>
+<p>Consider two people with severe chronic pain, both taking the same opioid daily. Both develop tolerance, and both would go through the same withdrawal if they stopped abruptly. Yet society separates them by gatekeeping and money.</p>
+<p>The insured patient has a licensed physician, a pharmacy, and a regulated supply. Society calls them a pain patient managing a medical condition.</p>
+<p>The uninsured or cut-off user lacks money, insurance, or a doctor willing to risk scrutiny from regulators, so they buy a pill on the street. Society calls them a junkie.</p>
+<p>Same body. Same drug. Same dependence. Different paperwork, different label, different life.</p>
+<p>The opioid epidemic made this brutally visible. Purdue Pharma marketed OxyContin aggressively starting in 1996 and later pleaded guilty to federal criminal charges, yet the people most punished were often the patients who ended up dependent, and then the ones pushed toward heroin and fentanyl when prescriptions were tightened. The company that built the fire paid fines. The people who were standing in it went to prison, or to the morgue.</p>
+<p>Even the treatments carried the fingerprints of politics. For decades, methadone was confined to specially licensed clinics under heavy regulation, and buprenorphine required a special federal waiver until that requirement was dropped in 2023. Evidence-based treatment was rationed by law, not by science. A doctor who wanted to help a dependent patient needed a permission slip from the same government that had made the patient's supply a felony.</p>
+<p>Behavioral obsessions get sorted by economic output too. A person who wakes up thinking about a project, works fourteen hours a day at the expense of their health and relationships, and cannot stop is praised for "passion" and "drive," because the obsession generates taxable income. A person who uses a chemical to quiet a dysregulated nervous system or survive trauma is condemned, because their coping mechanism produces nothing the state can tax or sell.</p>
+<p>This is not to say that workaholism and heroin use are the same. They are not. But the comparison exposes how much of the moral vocabulary depends on who the user is, what the user produces, and whether the supply is regulated and taxed.</p>
+<hr />
+<h2>What this means for the person in the water</h2>
+<p>So what does any of this do for the person in the water? That is the only question that matters here, because this is a rescue boat, not a history lecture.</p>
+<p>It does three things.</p>
+<p>First, it tells you the label is not the truth about you. If the state calls your boat a crime and someone else's boat a business, that is the state's math, not your worth. The soldier with morphine was a hero. The immigrant with opium was a criminal. The executive with bourbon is a consumer. The kid on the street with a pill is a junkie. None of those labels describe the water. They describe who was standing on the shore when the boat came in.</p>
+<p>Second, it tells you why help is so hard to get. The same system that wrote the label also wrote the rules for who is allowed to help you. A doctor can lose a license for treating you. A clinic can be shut down for serving you. A treatment that works can be locked behind a waiver for decades. When you cannot find help, it is not always because help does not exist. Sometimes it is because the law made it illegal to offer it to you.</p>
+<p>Third, and hardest: knowing the label is political does not make the boat stop working, and it does not make the damage disappear. The water is still real. The boat still leaks. The people you love can still get hurt when it goes under. Understanding that the label was built by tax codes and racial panic does not excuse the damage, and it does not fix the baseline. It only clears away one lie so you can see the real problem underneath it.</p>
+<p>That is what translation is. The system sees the boat. The person is in the water. You translate one to the other, and you do it without lying about either side.</p>
+<hr />
+<h2>Separating biology from the label</h2>
+<p>None of this means dependence is not real. Substances can hijack reward pathways and wreck lives. Compulsion, loss of control, tolerance, and withdrawal are neurological facts. And the legal categories are not pure fiction: a regulated pharmacy supply has known dose and purity, while street supply can be contaminated, which is a real safety difference and not just a matter of labeling.</p>
+<p>What it does mean is that the biology of dependence and the social label of "addict" are two different machines. Clinical diagnosis, as in the DSM-5's substance use disorder criteria, is built around loss of control and continued use despite harm, not legal status. But who gets diagnosed, who gets treated, who gets arrested, and who gets shamed is decided largely outside the clinic, by tax codes, enforcement budgets, insurance status, and who happened to be in power when the lines were drawn.</p>
+<p>The biology is the water. The label is the weather report the shore wrote about the water. You need to know both, and you need to never confuse one for the other.</p>
+<hr />
+<h2>The doctrine</h2>
+<p>Explanation is not excuse. Biology is not a pardon. Trauma is not permission to harm. Function does not erase responsibility.</p>
+<p>But the reverse is also true, and it is the part people leave out: a label is not a harm. A law is not a moral verdict. A boat is not the enemy. The water is.</p>
+<p>The rescue boat explains the launch, not the damage.</p>
+<hr />
+<p><em>Part of WRH — What Really Happened. The Rescue Boat &amp; Other Counter-Narratives.</em></p>
+  </article>
+  <div class="cta">
+    <a class="btn" href="addiction-labels-politics-and-taxes.pdf" download>Download the Chapter (PDF)</a>
+  </div>
+  <footer class="site">
+    <p class="crisis">This is education, not therapy. If you are in crisis, call <b>988</b> or <b>988 Press 1</b> for the Veterans Crisis Line.</p>
+    <p class="legal">&copy; 2026 Daniel Bret Lingar &middot; All Rights Reserved<br>Proprietary Intellectual Property of Capitol Contracts LLC<br><span class="gold">UEI: HH77KN5AV5X7 &nbsp;|&nbsp; CAGE: 9ZFJ6</span></p>
+  </footer>
+</div>
+</body>
+</html>
